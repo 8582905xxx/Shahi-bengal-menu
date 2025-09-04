@@ -1,0 +1,822 @@
+{
+  "Momos": [
+    {
+      "name": "Darjeeling Steam Momo (8 pcs)",
+      "size": "",
+      "price": 80
+    },
+    {
+      "name": "Darjeeling Steam Paneer Momo (8 pcs)",
+      "size": "",
+      "price": 100
+    },
+    {
+      "name": "Pan Fried Momo (8 pcs)",
+      "size": "",
+      "price": 120
+    },
+    {
+      "name": "Kurkure Momo (8 pcs)",
+      "size": "",
+      "price": 130
+    },
+    {
+      "name": "Dragon Momo (8 pcs)",
+      "size": "",
+      "price": 140
+    },
+    {
+      "name": "Tandoori Momo (8 pcs)",
+      "size": "",
+      "price": 150
+    },
+    {
+      "name": "Momo Lasagna",
+      "size": "",
+      "price": 220
+    }
+  ],
+  "Rolls": [
+    {
+      "name": "Veg Roll",
+      "size": "",
+      "price": 70
+    },
+    {
+      "name": "Paneer Roll",
+      "size": "",
+      "price": 80
+    },
+    {
+      "name": "Mushroom Roll",
+      "size": "",
+      "price": 90
+    },
+    {
+      "name": "Laccha Paneer Roll",
+      "size": "",
+      "price": 100
+    },
+    {
+      "name": "Laccha Mushroom Roll",
+      "size": "",
+      "price": 100
+    },
+    {
+      "name": "Paneer Thread Roll",
+      "size": "",
+      "price": 220
+    },
+    {
+      "name": "Spring Roll",
+      "size": "",
+      "price": 70
+    },
+    {
+      "name": "Laccha Paratha",
+      "size": "",
+      "price": 45
+    },
+    {
+      "name": "Roll Paratha",
+      "size": "",
+      "price": 35
+    }
+  ],
+  "Noodles": [
+    {
+      "name": "Veg Chowmin (Half)",
+      "size": "Half",
+      "price": 60
+    },
+    {
+      "name": "Veg Chowmin (Full)",
+      "size": "Full",
+      "price": 80
+    },
+    {
+      "name": "Paneer Chowmin (Half)",
+      "size": "Half",
+      "price": 75
+    },
+    {
+      "name": "Paneer Chowmin (Full)",
+      "size": "Full",
+      "price": 100
+    },
+    {
+      "name": "Manchurian Chowmin (Half)",
+      "size": "Half",
+      "price": 70
+    },
+    {
+      "name": "Manchurian Chowmin (Full)",
+      "size": "Full",
+      "price": 90
+    },
+    {
+      "name": "Schezwan Chowmin (Full)",
+      "size": "Full",
+      "price": 100
+    },
+    {
+      "name": "Chilly Garlic Chowmin (Full)",
+      "size": "Full",
+      "price": 140
+    },
+    {
+      "name": "Hakka Noodle (Full)",
+      "size": "Full",
+      "price": 130
+    },
+    {
+      "name": "Rice Noodle (Full)",
+      "size": "Full",
+      "price": 170
+    },
+    {
+      "name": "Veg Manchurian (Half)",
+      "size": "Half",
+      "price": 80
+    },
+    {
+      "name": "Veg Manchurian (Full)",
+      "size": "Full",
+      "price": 120
+    },
+    {
+      "name": "Classic Chinese Starter (Veg chow, veg rice, Veg Manchurian)",
+      "size": "",
+      "price": 200
+    },
+    {
+      "name": "Mega Chinese Platter (Veg chow, veg rice, Veg Manchurian, Paneer chilly, Chilly potato, French fries, Coke)",
+      "size": "",
+      "price": 360
+    },
+    {
+      "name": "Garlic Naan",
+      "size": "",
+      "price": 60
+    },
+    {
+      "name": "Manchurian Fried Rice (Half)",
+      "size": "Half",
+      "price": 80
+    },
+    {
+      "name": "Manchurian Fried Rice (Full)",
+      "size": "Full",
+      "price": 140
+    }
+  ],
+  "Starters": [
+    {
+      "name": "Paneer Chilly (Half)",
+      "size": "Half",
+      "price": 100
+    },
+    {
+      "name": "Paneer Chilly (Full)",
+      "size": "Full",
+      "price": 170
+    },
+    {
+      "name": "Mushroom Chilly (Full)",
+      "size": "Full",
+      "price": 220
+    },
+    {
+      "name": "Crispy Babycorn (Full)",
+      "size": "Full",
+      "price": 180
+    },
+    {
+      "name": "Crispy Corn (Full)",
+      "size": "Full",
+      "price": 140
+    },
+    {
+      "name": "American Corns Paper (Full)",
+      "size": "Full",
+      "price": 140
+    },
+    {
+      "name": "Chilly Potato (Full)",
+      "size": "Full",
+      "price": 130
+    },
+    {
+      "name": "Honey Chilly Potato (Full)",
+      "size": "Full",
+      "price": 160
+    },
+    {
+      "name": "Paneer Pakoda (Full)",
+      "size": "Full",
+      "price": 160
+    },
+    {
+      "name": "Bengali Pakoda (Full)",
+      "size": "Full",
+      "price": 180
+    },
+    {
+      "name": "Paneer Crispy (Full)",
+      "size": "Full",
+      "price": 220
+    },
+    {
+      "name": "Cheese Ball (Full)",
+      "size": "Full",
+      "price": 220
+    },
+    {
+      "name": "Peanut Masala (Full)",
+      "size": "Full",
+      "price": 160
+    },
+    {
+      "name": "Paneer Barbeque (Full)",
+      "size": "Full",
+      "price": 180
+    },
+    {
+      "name": "French Fries (Full)",
+      "size": "Full",
+      "price": 100
+    },
+    {
+      "name": "Peri Peri French Fries (Full)",
+      "size": "Full",
+      "price": 120
+    },
+    {
+      "name": "Paneer BT Masala (Half)",
+      "size": "Half",
+      "price": 110
+    },
+    {
+      "name": "Paneer BT Masala (Full)",
+      "size": "Full",
+      "price": 190
+    },
+    {
+      "name": "Kadhai Paneer (Half)",
+      "size": "Half",
+      "price": 110
+    },
+    {
+      "name": "Kadhai Paneer (Full)",
+      "size": "Full",
+      "price": 190
+    },
+    {
+      "name": "Matar Paneer (Half)",
+      "size": "Half",
+      "price": 110
+    },
+    {
+      "name": "Matar Paneer (Full)",
+      "size": "Full",
+      "price": 190
+    },
+    {
+      "name": "Tawa Paneer (Half)",
+      "size": "Half",
+      "price": 150
+    },
+    {
+      "name": "Tawa Paneer (Full)",
+      "size": "Full",
+      "price": 260
+    },
+    {
+      "name": "Shahi Paneer (Half)",
+      "size": "Half",
+      "price": 150
+    },
+    {
+      "name": "Shahi Paneer (Full)",
+      "size": "Full",
+      "price": 260
+    },
+    {
+      "name": "Paneer Lababdar (Half)",
+      "size": "Half",
+      "price": 120
+    },
+    {
+      "name": "Paneer Lababdar (Full)",
+      "size": "Full",
+      "price": 200
+    },
+    {
+      "name": "Palak Paneer (Half)",
+      "size": "Half",
+      "price": 140
+    },
+    {
+      "name": "Palak Paneer (Full)",
+      "size": "Full",
+      "price": 230
+    },
+    {
+      "name": "Paneer Angara (Half)",
+      "size": "Half",
+      "price": 140
+    },
+    {
+      "name": "Paneer Angara (Full)",
+      "size": "Full",
+      "price": 240
+    },
+    {
+      "name": "Lachnavi Paneer (Half)",
+      "size": "Half",
+      "price": 120
+    },
+    {
+      "name": "Lachnavi Paneer (Full)",
+      "size": "Full",
+      "price": 200
+    },
+    {
+      "name": "Paneer Tikka Masala (Full)",
+      "size": "Full",
+      "price": 280
+    },
+    {
+      "name": "Mushroom Masala (Half)",
+      "size": "Half",
+      "price": 110
+    },
+    {
+      "name": "Mushroom Masala (Full)",
+      "size": "Full",
+      "price": 190
+    },
+    {
+      "name": "Matar Mushroom (Half)",
+      "size": "Half",
+      "price": 120
+    },
+    {
+      "name": "Matar Mushroom (Full)",
+      "size": "Full",
+      "price": 220
+    },
+    {
+      "name": "Mushroom Kadhai (Half)",
+      "size": "Half",
+      "price": 140
+    },
+    {
+      "name": "Mushroom Kadhai (Full)",
+      "size": "Full",
+      "price": 230
+    },
+    {
+      "name": "Mushroom Do Pyaza (Half)",
+      "size": "Half",
+      "price": 130
+    },
+    {
+      "name": "Mushroom Do Pyaza (Full)",
+      "size": "Full",
+      "price": 230
+    },
+    {
+      "name": "Palak Corn (Full)",
+      "size": "Full",
+      "price": 200
+    },
+    {
+      "name": "Paneer Bhurji (Full)",
+      "size": "Full",
+      "price": 220
+    },
+    {
+      "name": "Paneer Do Pyaza (Half)",
+      "size": "Half",
+      "price": 120
+    },
+    {
+      "name": "Paneer Do Pyaza (Full)",
+      "size": "Full",
+      "price": 220
+    },
+    {
+      "name": "Kaju Masala (Full)",
+      "size": "Full",
+      "price": 300
+    },
+    {
+      "name": "Paneer Handi (Full)",
+      "size": "Full",
+      "price": 300
+    },
+    {
+      "name": "Paneer BT Masala Special (Full)",
+      "size": "Full",
+      "price": 250
+    },
+    {
+      "name": "Paneer Lababdar Special (Full)",
+      "size": "Full",
+      "price": 270
+    },
+    {
+      "name": "Paneer Yainee (Full)",
+      "size": "Full",
+      "price": 320
+    },
+    {
+      "name": "Paneer Khurchan (Full)",
+      "size": "Full",
+      "price": 300
+    },
+    {
+      "name": "Mysterious Paneer (Chef Special)",
+      "size": "Full",
+      "price": null
+    },
+    {
+      "name": "Paneer Kulcha",
+      "size": "",
+      "price": 80
+    },
+    {
+      "name": "Paneer Paratha (w/o curd)",
+      "size": "",
+      "price": 50
+    },
+    {
+      "name": "Paneer Fried Rice (Half)",
+      "size": "Half",
+      "price": 90
+    },
+    {
+      "name": "Paneer Fried Rice (Full)",
+      "size": "Full",
+      "price": 150
+    },
+    {
+      "name": "Paneer Biryani (Desi Vasa)",
+      "size": "Full",
+      "price": 260
+    }
+  ],
+  "Combo": [
+    {
+      "name": "Chola Kulcha",
+      "size": "",
+      "price": 170
+    },
+    {
+      "name": "Masala Kulcha",
+      "size": "",
+      "price": 70
+    }
+  ],
+  "Shahi Sabji": [
+    {
+      "name": "Dal Makhni (Full)",
+      "size": "Full",
+      "price": 250
+    },
+    {
+      "name": "Dal Fry (Half)",
+      "size": "Half",
+      "price": 80
+    },
+    {
+      "name": "Dal Fry (Full)",
+      "size": "Full",
+      "price": 130
+    },
+    {
+      "name": "Dal Tadka (Full)",
+      "size": "Full",
+      "price": 150
+    },
+    {
+      "name": "Chana Masala (Half)",
+      "size": "Half",
+      "price": 100
+    },
+    {
+      "name": "Chana Masala (Full)",
+      "size": "Full",
+      "price": 180
+    },
+    {
+      "name": "Mix Veg (Half)",
+      "size": "Half",
+      "price": 110
+    },
+    {
+      "name": "Mix Veg (Full)",
+      "size": "Full",
+      "price": 220
+    },
+    {
+      "name": "Banarasi Dum Aloo (Full)",
+      "size": "Full",
+      "price": 200
+    },
+    {
+      "name": "Malai Kofta (Full)",
+      "size": "Full",
+      "price": 250
+    },
+    {
+      "name": "Veg Kofta (Full)",
+      "size": "Full",
+      "price": 190
+    },
+    {
+      "name": "Aloo Bhujia (Full)",
+      "size": "Full",
+      "price": 170
+    },
+    {
+      "name": "Bengali Bhujia (Full)",
+      "size": "Full",
+      "price": 170
+    },
+    {
+      "name": "Kadhai Aloo (Half)",
+      "size": "Half",
+      "price": 100
+    },
+    {
+      "name": "Kadhai Aloo (Full)",
+      "size": "Full",
+      "price": 180
+    },
+    {
+      "name": "Aloo Do Pyaza (Half)",
+      "size": "Half",
+      "price": 120
+    },
+    {
+      "name": "Aloo Do Pyaza (Full)",
+      "size": "Full",
+      "price": 220
+    },
+    {
+      "name": "Bengali Dal Tadka (Half)",
+      "size": "Half",
+      "price": 120
+    },
+    {
+      "name": "Bengali Dal Tadka (Full)",
+      "size": "Full",
+      "price": 220
+    }
+  ],
+  "Shahi Bengal Special": [],
+  "Breads": [
+    {
+      "name": "Tawa Roti",
+      "size": "",
+      "price": 7
+    },
+    {
+      "name": "Tawa Bt Roti",
+      "size": "",
+      "price": 8
+    },
+    {
+      "name": "Tandoori Roti (Aata/Maida)",
+      "size": "",
+      "price": 15
+    },
+    {
+      "name": "Tandoori Bt Roti (Aata/Maida)",
+      "size": "",
+      "price": 20
+    },
+    {
+      "name": "Naan",
+      "size": "",
+      "price": 35
+    },
+    {
+      "name": "Bt Naan",
+      "size": "",
+      "price": 40
+    },
+    {
+      "name": "Aloo Paratha (w/o curd)",
+      "size": "",
+      "price": 40
+    },
+    {
+      "name": "Plain Paratha (Refine)",
+      "size": "",
+      "price": 25
+    },
+    {
+      "name": "Plain Paratha (Ghee)",
+      "size": "",
+      "price": 35
+    },
+    {
+      "name": "Baby Naan (with butter)",
+      "size": "",
+      "price": 35
+    }
+  ],
+  "Rice": [
+    {
+      "name": "Aloo Jeera (Full)",
+      "size": "Full",
+      "price": 150
+    },
+    {
+      "name": "Steam Rice (Half)",
+      "size": "Half",
+      "price": 60
+    },
+    {
+      "name": "Steam Rice (Full)",
+      "size": "Full",
+      "price": 120
+    },
+    {
+      "name": "Jeera Rice (Butter, Half)",
+      "size": "Half",
+      "price": 85
+    },
+    {
+      "name": "Jeera Rice (Butter, Full)",
+      "size": "Full",
+      "price": 150
+    },
+    {
+      "name": "Veg Fried Rice (Half)",
+      "size": "Half",
+      "price": 70
+    },
+    {
+      "name": "Veg Fried Rice (Full)",
+      "size": "Full",
+      "price": 130
+    },
+    {
+      "name": "Mixed Fried Rice (Full)",
+      "size": "Full",
+      "price": 220
+    },
+    {
+      "name": "Veg Pulao (Full)",
+      "size": "Full",
+      "price": 260
+    },
+    {
+      "name": "Veg Biryani (Desi Vasa)",
+      "size": "Full",
+      "price": 220
+    },
+    {
+      "name": "Soyabean Biryani (Desi Vasa)",
+      "size": "Full",
+      "price": 240
+    }
+  ],
+  "Soups": [
+    {
+      "name": "Veg Manchow Soup",
+      "size": "",
+      "price": 100
+    },
+    {
+      "name": "Winter Sp Hot & Sour Soup",
+      "size": "",
+      "price": 120
+    },
+    {
+      "name": "Tomato Soup",
+      "size": "",
+      "price": 140
+    }
+  ],
+  "Condiments": [
+    {
+      "name": "Green Salad",
+      "size": "",
+      "price": 70
+    },
+    {
+      "name": "Onion Salad",
+      "size": "",
+      "price": 40
+    },
+    {
+      "name": "Masala Cabbage",
+      "size": "",
+      "price": 70
+    },
+    {
+      "name": "Masala Papad (2 pcs)",
+      "size": "",
+      "price": 70
+    },
+    {
+      "name": "Fried Papad (2 pcs)",
+      "size": "",
+      "price": 30
+    },
+    {
+      "name": "Roasted Papad (2 pcs)",
+      "size": "",
+      "price": 30
+    },
+    {
+      "name": "Mix Raita",
+      "size": "",
+      "price": 75
+    },
+    {
+      "name": "Curd (300 g)",
+      "size": "",
+      "price": 60
+    }
+  ],
+  "Shakes & Refreshments": [
+    {
+      "name": "Cold Coffee",
+      "size": "",
+      "price": 120
+    },
+    {
+      "name": "Cold Coffee (with Ice Cream)",
+      "size": "",
+      "price": 130
+    },
+    {
+      "name": "Oreo Shake",
+      "size": "",
+      "price": 120
+    },
+    {
+      "name": "Oreo Shake (with Ice Cream)",
+      "size": "",
+      "price": 140
+    },
+    {
+      "name": "Kitkat Shake",
+      "size": "",
+      "price": 140
+    },
+    {
+      "name": "Kitkat Shake (with Ice Cream)",
+      "size": "",
+      "price": 160
+    },
+    {
+      "name": "Vanilla Shake",
+      "size": "",
+      "price": 130
+    },
+    {
+      "name": "Vanilla Shake (with Ice Cream)",
+      "size": "",
+      "price": 150
+    },
+    {
+      "name": "Virgin Mojito",
+      "size": "",
+      "price": 99
+    },
+    {
+      "name": "Blue Lagoon",
+      "size": "",
+      "price": 99
+    },
+    {
+      "name": "Lemonade",
+      "size": "",
+      "price": 99
+    }
+  ],
+  "Dessert": [
+    {
+      "name": "Ice Creams",
+      "size": "",
+      "price": null
+    },
+    {
+      "name": "Rosogulla (per piece)",
+      "size": "",
+      "price": 25
+    },
+    {
+      "name": "Firni",
+      "size": "",
+      "price": null
+    }
+  ]
+}
